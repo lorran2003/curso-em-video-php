@@ -1,0 +1,22 @@
+#container-result{
+    display: flex;
+}
+
+#struct-left{
+    border-right: solid 2px #27272a;
+}
+
+
+
+#container-divisor{
+    border-bottom: solid 2px #27272a;
+    width: 40px;
+}
+
+span{
+    display: block;
+    padding: 5px;
+}
+#sobra{
+    text-decoration: underline;
+}

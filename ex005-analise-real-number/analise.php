@@ -1,7 +1,7 @@
 <?php
 function separator(): string
 {
-    $value = $_GET["number"];
+    $value = $_POST["number"];
     if (!is_numeric($value)) {
         return "<p>Apenas será valido valores númericos: $value</p>";
     }
@@ -10,7 +10,7 @@ function separator(): string
     $parts = explode(',',$numberWithSignal,2);
     $before = $parts[0];
     $after = $parts[1];
-    return("<p>Antes da virgula: $before <br/>Depois da virgula: $after</p>");
+    return("<p>Antes da virgula: $before <br/>Depois da virgula: 0,$after</p>");
 }
 ?>
 
